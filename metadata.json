@@ -1,0 +1,6 @@
+{
+  "name": "Aetherforge — Arcane Destruction Sandbox",
+  "description": "A real-time Three.js wizard sandbox featuring terrain-deforming meteors, burning structures, freezing rivers, building-cleaving blades, and gravitational black holes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
